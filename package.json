@@ -1,0 +1,7 @@
+{
+  "name": "industrial-software-prune",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "工业软件导论考试速成静态复习站"
+}
